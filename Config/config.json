@@ -1,0 +1,24 @@
+{
+  "Imap": {
+    "Host": "imap.yourmail.com",
+    "Port": 993,
+    "UseSsl": true,
+    "Username": "your_email@example.com",
+    "Password": "your_password"
+  },
+  "Programs": [
+    {
+      "Name": "program1",
+      "KeywordsFile": "Data/keywords_program1.txt"
+    },
+    {
+      "Name": "program2",
+      "KeywordsFile": "Data/keywords_program2.txt"
+    },
+    {
+      "Name": "program3",
+      "KeywordsFile": "Data/keywords_program3.txt"
+    }
+  ],
+  "BackupsFile": "Data/backups.txt"
+}
