@@ -1,4 +1,5 @@
-﻿// See https://aka.ms/new-console-template for more information
+﻿// Commented using will be probably use
+//using System.IO //File class
 using System.Text.Json;
 using BackupMonitor.Models;
 using BackupMonitor.Services;
